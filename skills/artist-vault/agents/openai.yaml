@@ -1,0 +1,4 @@
+interface:
+  display_name: "Artist Vault"
+  short_description: "Build a cited local creative-practice vault"
+  default_prompt: "Help me turn this Obsidian vault into a sourced creative practice."

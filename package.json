@@ -1,0 +1,19 @@
+{
+  "name": "artist-vault",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A local-first, Obsidian-compatible practice memory for artists and their AI collaborators.",
+  "scripts": {
+    "vault:init": "node scripts/init-vault.js",
+    "vault:lint": "node scripts/lint-vault.js",
+    "test": "node scripts/test-vault.js && node scripts/lint-vault.js --vault examples/quiet-form"
+  },
+  "keywords": [
+    "obsidian",
+    "artist-vault",
+    "creative-practice",
+    "local-first",
+    "agent-skill"
+  ],
+  "license": "MIT"
+}
