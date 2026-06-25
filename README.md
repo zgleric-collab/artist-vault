@@ -41,6 +41,15 @@ skills-compatible agents. It directs an agent to preserve source boundaries,
 write Obsidian-compatible notes, and treat AI interpretation as a hypothesis
 unless a source supports it.
 
+## Contributing
+
+Start with [CONTRIBUTING.md](CONTRIBUTING.md) and [ROADMAP.md](ROADMAP.md).
+The best early contributions are small: one safer template, one clearer lint
+rule, one sourced public example, or one documentation improvement that helps a
+creator use the vault without trusting a black box.
+
+Maintainers can seed GitHub Issues from [docs/first-issues.md](docs/first-issues.md).
+
 ## Scope
 
 The starter template is media-neutral: an artifact can be an image, musical notation,

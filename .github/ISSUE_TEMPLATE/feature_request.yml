@@ -1,0 +1,45 @@
+name: Feature request
+description: Suggest a change to the vault template, linter, Skill, or workflow.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: Creative-practice need
+      description: What real workflow would this help?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: Describe the smallest useful version of the change.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Vault template
+        - Linter
+        - Agent Skill
+        - Documentation
+        - Example case
+        - Obsidian workflow
+        - Model workflow
+    validations:
+      required: true
+  - type: textarea
+    id: risks
+    attributes:
+      label: Risks or boundaries
+      description: Could this expose private work, encourage unsupported claims, or make Markdown less portable?
+  - type: checkboxes
+    id: boundaries
+    attributes:
+      label: Boundary check
+      options:
+        - label: This request does not require ranking art or claiming universal taste.
+          required: true

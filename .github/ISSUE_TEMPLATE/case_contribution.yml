@@ -1,0 +1,49 @@
+name: Public case contribution
+description: Propose a safe public example case for the vault.
+title: "[Case]: "
+labels: ["example-case", "source-discipline"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Case summary
+      description: What creative question or practice loop does this case demonstrate?
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources and rights
+      description: List source URLs, rights statements, and retrieval dates.
+      placeholder: |
+        - Source URL:
+          Rights:
+          Retrieved at:
+    validations:
+      required: true
+  - type: dropdown
+    id: material
+    attributes:
+      label: Material type
+      options:
+        - Public domain
+        - Openly licensed
+        - Self-owned
+        - Metadata-only example
+        - Unsure
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Proposed notes
+      description: Which Source, Artwork, Reference, Direction, and Practice notes will be included?
+  - type: checkboxes
+    id: boundaries
+    attributes:
+      label: Safety check
+      options:
+        - label: This case does not include private images, biometric data, confidential briefs, or unclear redistribution rights.
+          required: true
+        - label: Interpretations will be marked as interpretations or hypotheses unless a source supports them.
+          required: true
